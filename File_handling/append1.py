@@ -1,0 +1,6 @@
+# f=open(r'C:\Users\vidhy\PycharmProjects\PythonProject_DSC\demo_file\course_details','a')
+# # f.write('vvvvvv\n')
+# # f.write('zzzzzz')
+# f.write('vidhya\n')
+f=open("practice",'a')
+f.write('ooooo\n')
